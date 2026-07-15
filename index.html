@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Safety Care Alert is a cloud-native workplace safety platform for instant duress alarms, real-time alerts, and enterprise-ready operations." />
+  <title>Safety Care Alert</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Safety Care Alert home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"></path>
+          </svg>
+        </span>
+        <span>Safety Care Alert</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#architecture">Architecture</a>
+        <a href="#about">About</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#opensource">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="dot"></span> Phase 1 • Active Development</div>
+          <h1>Cloud-native workplace safety platform</h1>
+          <p class="lede">
+            Building the infraestructure that keeps workers safe - in the open
+          </p>
+          
+          <!-- <p class="lede">
+            Safety Care Alert is a real-time duress alarm platform designed for small practices, hospitals, and multi-site
+            organisations. It starts as a single-instance solution and grows toward a scalable cloud-native SaaS.
+          </p> -->
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#roadmap">View Roadmap</a>
+            <a class="btn btn-secondary" href="#architecture">See Architecture</a>
+          </div>
+
+          <div class="hero-stats" aria-label="Project highlights">
+            <div class="stat">
+              <strong>49%</strong>
+              <span>Core platform complete</span>
+            </div>
+            <div class="stat">
+              <strong>3</strong>
+              <span>Phases planned</span>
+            </div>
+            <div class="stat">
+              <strong>Real-time</strong>
+              <span>WebSocket alerting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="glow glow-1"></div>
+          <div class="glow glow-2"></div>
+
+          <div class="visual-panel">
+            <div class="visual-panel__top">
+              <span class="chip"><i></i> Platform active</span>
+              <span class="chip chip-soft"> Phase 1 - In Progress</span>
+              <!-- <span class="chip chip-soft">Single static site</span> -->
+            </div>
+
+            <img src="assets/image1.png" alt="Safety Care Alert poster artwork" class="hero-image" />
+            <div class="hero-badge">
+              <div>
+                <strong>Safety Care Platform</strong>
+                <span>Cloud-native duress response</span>
+              </div>
+              <div class="hero-badge__right">
+                <strong>Phase 1</strong>
+                <span>In progress</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section section-light">
+      <div class="container">
+        <div class="section-label">Architecture Overview</div>
+        <h2 class="section-title">Cloud-native from the ground up.</h2>
+        <p class="section-lede">
+          The project is organised as a modular <a href="https://quarkus.io" target="_blank" style="color: #0000ee; text-decoration: underline;">Quarkus</a> a Kubernetes-native Java framework designed to optimize Java for microservices, serverless, and cloud environments. The platform with leverage among other features real-time alerts, a shared domain layer, and a clear
+          roadmap from single-instance deployment to a cloud-native architecture.
+        </p>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="icon">⚡</div>
+            <h3>Client Layer</h3>
+            <ul>
+              <li><span>✓</span> Desktop application</li>
+              <li><span>✓</span> Software panic button</li>
+              <li><span>✓</span> Offline SQLite cache</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">🛡</div>
+            <h3>API &amp; Real-Time Layer</h3>
+            <ul>
+              <li><span>✓</span> REST APIs</li>
+              <li><span>✓</span> WebSocket alert engine</li>
+              <li><span>✓</span> Authentication &amp; RBAC</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">◫</div>
+            <h3>Data Layer</h3>
+            <ul>
+              <li><span>✓</span> SQLite for local caching</li>
+              <li><span>✓</span> PostgreSQL migration planned</li>
+              <li><span>✓</span> Event and audit history</li>
+            </ul>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">☁</div>
+            <h3>Infrastructure Layer</h3>
+            <ul>
+              <li><span>✓</span> Cloud deployment foundation</li>
+              <li><span>✓</span> Kafka roadmap</li>
+              <li><span>✓</span> CI/CD and horizontal scaling</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-label">About</div>
+        <h2 class="section-title">Built to protect the people who keep the world running.</h2>
+
+        <div class="about-grid">
+          <article class="statement-card">
+            <h3>Fast, reliable help when every second matters.</h3>
+            <p>
+              Safety Care Alert is designed for workplaces that need a simple way to raise an alarm, notify the right people,
+              and keep a secure record of every event.
+            </p>
+            <p>
+              The platform grows from a single-site deployment into a multi-tenant SaaS with structured workplaces, safety groups,
+              device registration, and clear operational visibility.
+            </p>
+          </article>
+
+          <div class="value-grid">
+            <article class="mini-card">
+              <strong>Worker First</strong>
+              <p>Every design decision starts with the person who needs help, not the admin panel.</p>
+            </article>
+            <article class="mini-card">
+              <strong>Open by Default</strong>
+              <p>Transparent architecture, public roadmap, and GitHub-first development.</p>
+            </article>
+            <article class="mini-card">
+              <strong>Enterprise Grade</strong>
+              <p>Built to scale across sites, teams, and roles without losing clarity.</p>
+            </article>
+            <article class="mini-card">
+              <strong>Always Improving</strong>
+              <p>Features evolve in phases so visitors can see what is complete and what is next.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section section-light">
+      <div class="container">
+        <div class="section-label">Product Roadmap</div>
+        <h2 class="section-title">Three phases from core platform to enterprise SaaS.</h2>
+        <p class="section-lede">The roadmap below reflects the current maturity of the project and the next architectural steps.</p>
+
+        <div class="roadmap-grid">
+          <article class="phase-card">
+            <div class="phase-head">
+              <div>
+                <span class="phase-kicker">Phase 1</span>
+                <h3>Core Platform</h3>
+              </div>
+              <span class="badge badge-current">Current</span>
+            </div>
+
+            <div class="metrics">
+              <div><strong>49%</strong><span>Overall progress</span></div>
+              <div><strong>12</strong><span>Features active</span></div>
+              <div><strong>17</strong><span>Total tracked items</span></div>
+            </div>
+
+            <div class="progress-list">
+              <div class="progress-item"><div class="row"><span>Core Domain &amp; Architecture</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Authentication &amp; Security</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Alarm Engine</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Real-time WebSocket Alerts</span><span>90%</span></div><div class="bar"><i style="width:90%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Desktop Client</span><span>45%</span></div><div class="bar"><i style="width:45%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Multi-Tenant Foundation</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Device Registration</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Workplace Management</span><span>60%</span></div><div class="bar"><i style="width:60%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Safety Group Management</span><span>60%</span></div><div class="bar"><i style="width:60%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Audit Logging</span><span>65%</span></div><div class="bar"><i style="width:65%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Offline SQLite Support</span><span>70%</span></div><div class="bar"><i style="width:70%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Cloud Deployment</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Administration Portal</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Reporting &amp; Analytics</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Physical Panic Button</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Notification Channels</span><span>80%</span></div><div class="bar"><i style="width:80%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Enterprise Integrations</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+            </div>
+          </article>
+
+          <article class="phase-card">
+            <div class="phase-head">
+              <div>
+                <span class="phase-kicker">Phase 2</span>
+                <h3>Cloud-Native Infrastructure</h3>
+              </div>
+              <span class="badge badge-next">Planned</span>
+            </div>
+
+            <div class="metrics">
+              <div><strong>0%</strong><span>Overall progress</span></div>
+              <div><strong>0</strong><span>Features active</span></div>
+              <div><strong>11</strong><span>Total tracked items</span></div>
+            </div>
+
+            <div class="progress-list">
+              <div class="progress-item"><div class="row"><span>PostgreSQL Migration</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Apache Kafka Event Streaming</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Service Registry &amp; Discovery</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Distributed Event Processing</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Stateless Application Services</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Horizontal Scaling</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Load Balancing</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Centralised Configuration</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Containerised Deployment</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>CI/CD Pipeline</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Monitoring &amp; Observability</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+            </div>
+          </article>
+
+          <article class="phase-card">
+            <div class="phase-head">
+              <div>
+                <span class="phase-kicker">Phase 3</span>
+                <h3>Enterprise SaaS Platform</h3>
+              </div>
+              <span class="badge badge-future">Future</span>
+            </div>
+
+            <div class="metrics">
+              <div><strong>0%</strong><span>Overall progress</span></div>
+              <div><strong>0</strong><span>Features active</span></div>
+              <div><strong>9</strong><span>Total tracked items</span></div>
+            </div>
+
+            <div class="progress-list">
+              <div class="progress-item"><div class="row"><span>Enterprise Administration</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Role-Based Access Control</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Executive Dashboard</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Reporting &amp; Analytics</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Compliance &amp; Audit Reports</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Android Application</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>iOS Application</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>REST API &amp; Webhooks</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+              <div class="progress-item"><div class="row"><span>Multi-Region Deployment</span><span>0%</span></div><div class="bar"><i style="width:0%"></i></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="dark-panel">
+          <div class="section-label section-label-light">Platform Design</div>
+          <h2 class="section-title section-title-light">Multi-tenant. Highly scalable. Built for growth.</h2>
+          <p class="section-lede section-lede-light">
+            The platform is structured to support many workplaces, many groups, and many devices while preserving clear event
+            ownership and a simple user experience.
+          </p>
+
+          <div class="stack-grid">
+            <article class="stack-card">
+              <h4>Tenant</h4>
+              <p>One organisation such as a health network, school, or enterprise business unit.</p>
+              <ul>
+                <li>Organisation-wide configuration</li>
+                <li>Tenant identity and ownership</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h4>Workplaces</h4>
+              <p>Multiple sites or facilities under the same tenant.</p>
+              <ul>
+                <li>Per-site settings</li>
+                <li>Independent workplace registration</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h4>Safety Groups</h4>
+              <p>Groups within each workplace that receive alerts together.</p>
+              <ul>
+                <li>Group membership rules</li>
+                <li>Alarm fan-out to all participants</li>
+              </ul>
+            </article>
+            <article class="stack-card">
+              <h4>Devices</h4>
+              <p>Desktop software buttons and future hardware triggers ready to raise an alarm.</p>
+              <ul>
+                <li>Desktop client support</li>
+                <li>Physical device roadmap</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="opensource" class="section section-light">
+      <div class="container">
+        <div class="section-label">Open Source</div>
+        <h2 class="section-title">Open source and built in the open.</h2>
+        <p class="section-lede">Follow the development of Safety Care Alert on GitHub and track the repository as the project grows.</p>
+
+        <div class="opensource-grid">
+          <article class="repo-card">
+            <div class="repo-title-row">
+              <div>
+                <span class="phase-kicker">Repository</span>
+                <h3>alexpadillarosas/duress-alarm</h3>
+              </div>
+              <span class="repo-url">github.com/alexpadillarosas/duress-alarm</span>
+            </div>
+
+            <div class="repo-stats">
+              <!-- <div><strong>5</strong><span>Commits</span></div> -->
+              <!-- <div><strong>1</strong><span>Contributors</span></div> -->
+              <!-- <div><strong>0</strong><span>Stars</span></div> -->
+              <!-- <div><strong>0</strong><span>Forks</span></div> -->
+            </div>
+
+            <div class="repo-actions">
+              <a class="btn btn-primary" href="https://github.com/alexpadillarosas/duress-alarm" target="_blank" rel="noreferrer">View on GitHub</a>
+              <a class="btn btn-secondary" href="#roadmap">See Progress</a>
+            </div>
+          </article>
+
+          <!-- <article class="repo-card repo-card-soft">
+            <h3>Why this works well on S3</h3>
+            <ul class="check-list">
+              <li><span>✓</span> Pure static HTML, CSS, and JavaScript with no backend dependencies.</li>
+              <li><span>✓</span> Easy to host on Amazon S3 and optionally place behind CloudFront later.</li>
+              <li><span>✓</span> Fast to update, version, and deploy from GitHub.</li>
+              <li><span>✓</span> Matches the polished SaaS style shown in your screenshots.</li>
+            </ul>
+          </article> -->
+        </div>
+
+        <h2 class="section-title">Development Test Coverage</h2>
+          <p>
+            Real-time verification logs confirming system initialization, active local database migration scripts, 
+            and active security filter registry contexts across the core platform workspace.
+          </p>
+
+          <!-- Verification Images Stack Container (Matching dark-panel Default Width) -->
+          <div style="display: flex; flex-direction: column; gap: 24px; margin-top: 30px; width: 100%;">
+            
+            <!-- Image Card 1: Console Standup -->
+            <div style="background-color: #1e1e1e; border-radius: 6px; padding: 16px; border: 1px solid #333; box-sizing: border-box; width: 100%;">
+              <img src="assets/quarkus-log.png" alt="Quarkus Duress Server Console Startup Log" style="width: 100%; height: auto; border-radius: 4px; border: 1px solid #444; display: block;" />
+              <div style="margin-top: 12px; color: #a0a0a0; font-size: 0.85rem; font-family: monospace; display: flex; justify-content: space-between;">
+                <span><strong>Log 1.1:</strong> Core Platform Standup</span>
+                <span style="color: #4caf50;">● Operational</span>
+              </div>
+            </div>
+
+            <!-- Image Card 2: Test Case Telemetry -->
+            <div style="background-color: #1e1e1e; border-radius: 6px; padding: 16px; border: 1px solid #333; box-sizing: border-box; width: 100%;">
+              <img src="assets/test-coverage.png" alt="Automated Test Suite Execution Telemetry" style="width: 100%; height: auto; border-radius: 4px; border: 1px solid #444; display: block;" />
+              <div style="margin-top: 12px; color: #a0a0a0; font-size: 0.85rem; font-family: monospace; display: flex; justify-content: space-between;">
+                <span><strong>Log 1.2:</strong> Test Automation Registry</span>
+                <span style="color: #4caf50;">● Passed</span>
+              </div>
+            </div>
+
+          </div>
+
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-line"></div>
+      <p>© Safety Care Platform • 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
